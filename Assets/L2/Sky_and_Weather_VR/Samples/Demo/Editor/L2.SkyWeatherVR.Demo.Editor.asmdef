@@ -1,0 +1,22 @@
+{
+    "name": "L2.SkyWeatherVR.Demo.Editor",
+    "rootNamespace": "L2.SkyWeatherVR.Demo.Editor",
+    "references": [
+        "L2.SkyWeatherVR",
+        "L2.SkyWeatherVR.Editor",
+        "L2.SkyWeatherVR.Demo",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
