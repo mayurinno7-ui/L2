@@ -1,0 +1,8 @@
+NASA_lroc_color_poles_1k.jpg
+Source: NASA's Scientific Visualization Studio, "CGI Moon Kit" (ID 4720), https://svs.gsfc.nasa.gov/4720
+Original file: lroc_color_poles_1k.jpg (1024 x 512, equirectangular, longitude 0 in the middle, east to the right).
+Data: Lunar Reconnaissance Orbiter Camera (LROC) colour mosaic, gaps filled with LOLA albedo (LRO laser altimeter).
+Credit: NASA's Scientific Visualization Studio (Visualizer: Ernie Wright; Scientist: Noah Petro).
+Check NASA's media usage guidelines (https://www.nasa.gov/nasa-brand-center/images-and-media/) before redistributing.
+Used by the sky shader as the moon albedo map (SkyProfile > Moon Texture). A procedural fallback, L2_MoonAlbedo,
+can be regenerated from Tools > L2 > Sky & Weather VR > Regenerate Moon Texture.
