@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e99d58a835e749b0c708d922c0c0e, type: 3}
+  m_Name: L2_Clouds_6_Storm
+  m_EditorClassIdentifier: L2.SkyWeatherVR::L2.SkyWeatherVR.CloudProfile
+  coverage: 1
+  coverageVariation: 0.32
+  density: 0.78
+  erosion: 0.56
+  baseSoftness: 0.6
+  shapeScale: 12269
+  detailScale: 860
+  weatherScale: 29372
+  altitude: 2000
+  thickness: 4200
+  hazeDistance: 17500
+  fadeStartDistance: 16000
+  maxDistance: 16000
+  farCoverage: 1
+  windSpeed: 21.6
+  windDirection: 60
+  morphPeriodMinutes: 8
+  weatherDrift: 0.6
+  opacity: 24
+  forwardScattering: 0.35
+  silverLining: 0.3
+  multiScattering: 0.27
+  powder: 0.7
+  ambient: 0.375
+  brightness: 0.5
+  overcastSky: 0.7
+  lightDimming: 0.6

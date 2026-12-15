@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e99d58a835e749b0c708d922c0c0e, type: 3}
+  m_Name: L2_Clouds_7_Snow
+  m_EditorClassIdentifier: L2.SkyWeatherVR::L2.SkyWeatherVR.CloudProfile
+  coverage: 1
+  coverageVariation: 0.1
+  density: 1.1
+  erosion: 0.28
+  baseSoftness: 0.5
+  shapeScale: 15000
+  detailScale: 1040
+  weatherScale: 29372
+  altitude: 540
+  thickness: 1380
+  hazeDistance: 8750
+  fadeStartDistance: 16000
+  maxDistance: 16000
+  farCoverage: 1
+  windSpeed: 5.4
+  windDirection: 60
+  morphPeriodMinutes: 26
+  weatherDrift: 0.2
+  opacity: 12
+  forwardScattering: 0.35
+  silverLining: 0.15
+  multiScattering: 0.66
+  powder: 0.2
+  ambient: 0.475
+  brightness: 0.85
+  overcastSky: 0.9
+  lightDimming: 0.55

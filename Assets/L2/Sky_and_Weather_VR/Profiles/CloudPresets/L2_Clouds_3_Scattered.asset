@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e99d58a835e749b0c708d922c0c0e, type: 3}
+  m_Name: L2_Clouds_3_Scattered
+  m_EditorClassIdentifier: L2.SkyWeatherVR::L2.SkyWeatherVR.CloudProfile
+  coverage: 0.75
+  coverageVariation: 0.5
+  density: 0.5
+  erosion: 0.8
+  baseSoftness: 0.3
+  shapeScale: 8000
+  detailScale: 1300
+  weatherScale: 29372
+  altitude: 1200
+  thickness: 480
+  hazeDistance: 17500
+  fadeStartDistance: 8000
+  maxDistance: 16000
+  farCoverage: 0
+  windSpeed: 9
+  windDirection: 60
+  morphPeriodMinutes: 20
+  weatherDrift: 0.35
+  opacity: 3
+  forwardScattering: 0.6
+  silverLining: 1
+  multiScattering: 0.6
+  powder: 0.5
+  ambient: 0.25
+  brightness: 1
+  overcastSky: 0
+  lightDimming: 0

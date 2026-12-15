@@ -1,0 +1,18 @@
+{
+    "name": "L2.SkyWeatherVR.Editor",
+    "rootNamespace": "L2.SkyWeatherVR.Editor",
+    "references": [
+        "L2.SkyWeatherVR"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

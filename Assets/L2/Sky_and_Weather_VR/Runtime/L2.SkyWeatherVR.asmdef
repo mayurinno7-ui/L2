@@ -1,0 +1,14 @@
+{
+    "name": "L2.SkyWeatherVR",
+    "rootNamespace": "L2.SkyWeatherVR",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
